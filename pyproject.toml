@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "playwright-website-investigate"
+version = "0.1.0"
+description = "Reusable Playwright browser investigator for complex website audits"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["playwright>=1.46,<2"]
+
+[project.scripts]
+website-investigate = "site_investigator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["site_investigator*"]
